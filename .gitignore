@@ -4,3 +4,5 @@ out/
 *.mp4
 *.blend
 *.blend1
+node_modules/
+moteur/site/src/data.js
