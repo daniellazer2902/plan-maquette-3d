@@ -53,13 +53,20 @@ rendu fidèle, joindre des photos du bâtiment ou une perspective : sans elles, 
 Chaque projet vit dans son dossier : `plan.png`, le relevé (`releve.json` ou `scene.json`), `controle.png` (le
 relevé redessiné sur le plan), `out/` (images et film).
 
+## Immeuble à plusieurs niveaux, plans scannés
+
+Pour les plans de géomètre d'un immeuble (un scan par niveau), le dossier `moteur/` lit les murs sur le scan, les
+assemble en droites propres, pose portes, fenêtres et escaliers, et produit une page de consultation en plan et en
+3D, avec un éditeur pour corriger la lecture automatique. Mode d'emploi : [moteur/README.md](moteur/README.md).
+Règles de lecture : [references/regles-plans-multiniveaux.md](references/regles-plans-multiniveaux.md).
+
 ## Limites
 
 - C'est une illustration, pas une maquette technique : pas de structure, pas de réglementation, des meubles et des
   matériaux génériques.
 - Le relevé se fait à l'œil sur le plan. Il est vérifié par superposition, mais il vaut ce que vaut l'image fournie :
   une photo prise de biais ou un plan sans cote donnent un résultat approché.
-- Un seul niveau à la fois.
+- Un seul niveau à la fois pour le film Blender ; les immeubles à plusieurs niveaux passent par `moteur/`.
 
 ## Crédits
 

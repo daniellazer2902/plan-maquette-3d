@@ -119,3 +119,6 @@ semble l'exiger.
   travailler avec des références.
 - references/format-releve.md : tous les champs de `releve.json` et `scene.json`, les types de meubles.
 - references/pieges.md : erreurs déjà rencontrées et leur remède (Windows, encodage, mémoire, durées).
+- Immeuble à plusieurs niveaux, plans de géomètre scannés : moteur/README.md (relevé par niveau, lecture
+  automatique, page plan et 3D avec éditeur) et references/regles-plans-multiniveaux.md (règles de murs, portes,
+  escaliers et contrôles, à appliquer sans exception).
